@@ -16,4 +16,4 @@ k_vol 3.8, anchor offset -79, TP +248, SL 145 (positif), chunk $228/bar, stages 
 
 ## Grade-local
 
-Hasil grade-local (driver process, 2 eksekusi identik) akan ditulis di sini setelah commit pertama.
+Hasil grade-local (driver process, 2 eksekusi identik, commit 9b88ca4): net PnL **+$8,871238**, 4 trades, win rate 100%, max drawdown 0,65%, 0 rejected, fee $0,550860 (2x fees tetap +$8,317865). Guardrails met (trades ok, symbols ok, drawdown ok), status finished. action_log_sha256 e1d0f353e0e6c41cd53122894e00d600c45d65a12100d6f11319140b60db4427. L1 regrade reproduced byte for byte.
